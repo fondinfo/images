@@ -1,4 +1,4 @@
-<svg width="53cm" height="30cm" version="1.1" viewBox="-3 -3 1053 588" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="53cm" height="30cm" version="1.1" viewBox="-3 -3 1053 590" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
  <g fill="none" stroke="#222">
   <line x1="430" x2="430" y1="60" y2="510" stroke-width="6"/>
   <g stroke-width="2">
@@ -16,40 +16,56 @@
  <rect x="422" y="412" width="16" height="16" rx="0" ry="0" fill="#fff" stroke="#fff" stroke-width="2"/>
  <g stroke="#d97706" stroke-width="3">
   <line x1="360" x2="688.46" y1="420" y2="420" fill="none"/>
-  <polygon points="688.46 420 685.96 416 695.96 420 685.96 424" fill="#d97706" fill-rule="evenodd"/>
+  <polygon points="695.96 420 685.96 424 688.46 420 685.96 416" fill="#d97706" fill-rule="evenodd"/>
  </g>
  <g stroke="#050" stroke-width="2.4">
   <line x1="780" x2="780" y1="400" y2="270.73" fill="none" stroke-dasharray="8"/>
-  <polygon points="780 270.73 776 273.23 780 263.23 784 273.23" fill="#050" fill-rule="evenodd"/>
+  <polygon points="780 263.23 784 273.23 780 270.73 776 273.23" fill="#050" fill-rule="evenodd"/>
  </g>
  <g stroke="#050" stroke-width="2.4">
-  <polyline points="730 400 730 380 446.73 380" fill="none" stroke-dasharray="8"/>
-  <polygon points="446.73 380 449.23 384 439.23 380 449.23 376" fill="#050" fill-rule="evenodd"/>
+  <g fill="none" stroke-dasharray="8">
+   <line x1="730" x2="730" y1="400" y2="387.07"/>
+   <path d="m730 387.07a7.0711 7.0711 0 0 0-7.071-7.071"/>
+   <line x1="722.93" x2="446.73" y1="380" y2="380"/>
+  </g>
+  <polygon points="439.23 380 449.23 376 446.73 380 449.23 384" fill="#050" fill-rule="evenodd"/>
  </g>
  <g stroke="#a00" stroke-width="2.4">
   <line x1="620" x2="689.27" y1="160" y2="160" fill="none"/>
-  <polygon points="689.27 160 686.77 156 696.77 160 686.77 164" fill="#a00" fill-rule="evenodd"/>
+  <polygon points="696.77 160 686.77 164 689.27 160 686.77 156" fill="#a00" fill-rule="evenodd"/>
  </g>
  <g stroke="#a00" stroke-width="2.4">
   <line x1="640" x2="689.27" y1="270" y2="270" fill="none"/>
-  <polygon points="689.27 270 686.77 266 696.77 270 686.77 274" fill="#a00" fill-rule="evenodd"/>
+  <polygon points="696.77 270 686.77 274 689.27 270 686.77 266" fill="#a00" fill-rule="evenodd"/>
  </g>
  <g stroke="#a00" stroke-width="2.4">
-  <polyline points="860 215 870 215 870 120 560 120 560 129.27" fill="none"/>
-  <polygon points="560 129.27 564 126.77 560 136.77 556 126.77" fill="#a00" fill-rule="evenodd"/>
+  <g fill="none">
+   <line x1="860" x2="866.46" y1="215" y2="215"/>
+   <path d="m866.46 215a3.5355 3.5355 0 0 0 3.536-3.536"/>
+   <line x1="870" x2="870" y1="211.46" y2="130"/>
+   <path d="m870 130a10 10 0 0 0-10-10"/>
+   <line x1="860" x2="563.28" y1="120" y2="120"/>
+   <path d="m563.28 120a3.277 3.277 0 0 0-3.277 3.277"/>
+   <line x1="560" x2="560" y1="123.28" y2="129.27"/>
+  </g>
+  <polygon points="560 136.77 556 126.77 560 129.27 564 126.77" fill="#a00" fill-rule="evenodd"/>
  </g>
  <g stroke="#a00" stroke-width="2.4">
-  <polyline points="870 120 870 60 630.73 60" fill="none"/>
-  <polygon points="630.73 60 633.23 64 623.23 60 633.23 56" fill="#a00" fill-rule="evenodd"/>
+  <g fill="none">
+   <line x1="870" x2="870" y1="130" y2="70"/>
+   <path d="m870 70a10 10 0 0 0-10-10"/>
+   <line x1="860" x2="630.73" y1="60" y2="60"/>
+  </g>
+  <polygon points="623.23 60 633.23 56 630.73 60 633.23 64" fill="#a00" fill-rule="evenodd"/>
  </g>
  <g stroke="#222" stroke-width="2.4">
   <line x1="300" x2="300" y1="560.73" y2="573.27" fill="none"/>
-  <polygon points="300 560.73 296 563.23 300 553.23 304 563.23" fill="#222" fill-rule="evenodd"/>
-  <polygon points="300 573.27 304 570.77 300 580.77 296 570.77" fill="#222" fill-rule="evenodd"/>
+  <polygon points="300 553.23 304 563.23 300 560.73 296 563.23" fill="#222" fill-rule="evenodd"/>
+  <polygon points="300 580.77 296 570.77 300 573.27 304 570.77" fill="#222" fill-rule="evenodd"/>
  </g>
  <g stroke="#222" stroke-width="2.4">
   <line x1="560" x2="560" y1="550" y2="573.27" fill="none"/>
-  <polygon points="560 573.27 564 570.77 560 580.77 556 570.77" fill="#222" fill-rule="evenodd"/>
+  <polygon points="560 580.77 556 570.77 560 573.27 564 570.77" fill="#222" fill-rule="evenodd"/>
  </g>
  <g fill="none" stroke="#000" stroke-dasharray="8" stroke-width="2">
   <line x1="200" x2="240" y1="55" y2="60"/>
@@ -63,116 +79,112 @@
  <rect x="480" y="220" width="160" height="110" rx="0" ry="0" fill="#197ad8" stroke="#000" stroke-width="2"/>
  <g>
   <rect x="240" y="38.889" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="70.038803" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="70.038803">PC</tspan></text>
+  <text x="300" y="70.0388" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="300" y="70.0388">PC</tspan></text>
  </g>
  <g>
   <rect x="240" y="118.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="150.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="150.039">IR</tspan></text>
+  <text x="300" y="150.039" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="300" y="150.039">IR</tspan></text>
  </g>
  <g>
   <rect x="240" y="278.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="310.03799">IRR</tspan></text>
+  <text x="300" y="310.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="300" y="310.038">IRR</tspan></text>
  </g>
  <g>
   <rect x="240" y="478.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="510.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="510.03799">DR</tspan></text>
+  <text x="300" y="510.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="300" y="510.038">DR</tspan></text>
  </g>
  <g>
   <rect x="240" y="198.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="230.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="230.039">SP</tspan></text>
+  <text x="300" y="230.039" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="300" y="230.039">SP</tspan></text>
  </g>
  <g>
   <path d="m243.33 400h93.334c12.886 0 23.333 8.954 23.333 20s-10.447 20-23.333 20h-93.334c-12.886 0-23.333-8.954-23.333-20s10.447-20 23.333-20z" fill="#ffa500" fill-rule="evenodd" stroke="#000"/>
-  <text x="290" y="431.289" fill="#000000" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="290" y="431.289">Clock</tspan></text>
+  <text x="290" y="431.289" fill="#000000" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="290" y="431.289">Clock</tspan></text>
  </g>
  <g>
   <rect x="500" y="38.889" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="70.038803" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="70.038803">SR</tspan></text>
+  <text x="560" y="70.0388" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="560" y="70.0388">SR</tspan></text>
  </g>
  <g>
   <rect x="500" y="138.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="170.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="170.039">ACC</tspan></text>
+  <text x="560" y="170.039" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="560" y="170.039">ACC</tspan></text>
  </g>
  <g>
   <rect x="490" y="228.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="520" y="260.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="260.03799">R0</tspan></text>
+  <text x="520" y="260.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="520" y="260.038">R0</tspan></text>
  </g>
  <g>
   <rect x="570" y="228.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="600" y="260.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="260.03799">R1</tspan></text>
+  <text x="600" y="260.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="600" y="260.038">R1</tspan></text>
  </g>
  <g>
   <rect x="490" y="278.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="520" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="310.03799">R2</tspan></text>
+  <text x="520" y="310.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="520" y="310.038">R2</tspan></text>
  </g>
  <g>
   <rect x="570" y="278.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="600" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="310.03799">…</tspan></text>
+  <text x="600" y="310.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="600" y="310.038">…</tspan></text>
  </g>
  <g>
   <rect x="500" y="478.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="510.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="510.03799">AR</tspan></text>
+  <text x="560" y="510.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="560" y="510.038">AR</tspan></text>
  </g>
- <polygon points="860 215 700 300 700 130" fill="#a00" fill-rule="evenodd" stroke="#000"/>
- <text x="760" y="228.75" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="760" y="228.75">ALU</tspan></text>
+ <polygon points="700 300 700 130 860 215" fill="#a00" fill-rule="evenodd" stroke="#000"/>
+ <text x="760" y="228.75" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="760" y="228.75">ALU</tspan></text>
  <g>
   <rect x="700" y="399.39" width="160" height="41.222" rx="4" ry="4" fill="#050" stroke="#000"/>
-  <text x="780" y="430.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="780" y="430.03799">CU</tspan></text>
+  <text x="780" y="430.038" fill="#ffffff" font-family="sans-serif" font-size="22.578" text-anchor="middle"><tspan x="780" y="430.038">CU</tspan></text>
  </g>
- <g fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle">
+ <g fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle">
   <text x="300" y="107.675"><tspan x="300" y="107.675">Program Counter</tspan></text>
   <text x="300" y="187.675"><tspan x="300" y="187.675">Instruction Reg</tspan></text>
-  <text x="300" y="347.67499"><tspan x="300" y="347.67499">Interrupt Request Reg</tspan></text>
-  <text x="300" y="547.67499"><tspan x="300" y="547.67499">Data Reg</tspan></text>
+  <text x="300" y="347.675"><tspan x="300" y="347.675">Interrupt Request Reg</tspan></text>
+  <text x="300" y="547.675"><tspan x="300" y="547.675">Data Reg</tspan></text>
   <text x="560" y="107.675"><tspan x="560" y="107.675">Status Reg</tspan></text>
   <text x="560" y="207.675"><tspan x="560" y="207.675">Accumulator</tspan></text>
-  <text x="560" y="357.67499"><tspan x="560" y="357.67499">General Purpose Regs</tspan></text>
-  <text x="560" y="547.67499"><tspan x="560" y="547.67499">Addr Reg</tspan></text>
-  <text x="780" y="467.67499"><tspan x="780" y="467.67499">Control Unit</tspan></text>
+  <text x="560" y="357.675"><tspan x="560" y="357.675">General Purpose Regs</tspan></text>
+  <text x="560" y="547.675"><tspan x="560" y="547.675">Addr Reg</tspan></text>
+  <text x="780" y="467.675"><tspan x="780" y="467.675">Control Unit</tspan></text>
   <text x="960" y="215.328"><tspan x="960" y="215.328">Arithmetic</tspan><tspan x="960" y="240.022">Logic Unit</tspan></text>
-  <text x="300" y="267.67499"><tspan x="300" y="267.67499">Stack Pointer</tspan></text>
+  <text x="300" y="267.675"><tspan x="300" y="267.675">Stack Pointer</tspan></text>
  </g>
- <g font-family="sans-serif" font-style="italic">
-  <g text-anchor="middle">
-   <text x="384" y="460.82501" fill="#333333" font-size="12.48px"><tspan x="384" y="460.82501">Internal Bus</tspan></text>
-   <text x="560" y="434.82501" fill="#b45309" font-size="12.48px"><tspan x="560" y="434.82501">Clock signal</tspan></text>
-   <text x="560" y="394.64999" fill="#005500" font-size="12px"><tspan x="560" y="394.64999">Control signals</tspan></text>
-  </g>
-  <g font-size="12.48px">
-   <text x="800" y="348.82501" fill="#005500"><tspan x="800" y="348.82501">op</tspan></text>
-   <text x="800" y="134.825" fill="#aa0000" text-anchor="middle"><tspan x="800" y="134.825">result</tspan></text>
-   <text x="800" y="74.824997" fill="#aa0000" text-anchor="middle"><tspan x="800" y="74.824997">flags</tspan></text>
-  </g>
-  <text x="312" y="580.65002" fill="#333333" font-size="12px"><tspan x="312" y="580.65002">Data Bus</tspan></text>
-  <text x="572" y="580.65002" fill="#333333" font-size="12px"><tspan x="572" y="580.65002">Address Bus</tspan></text>
+ <g font-family="sans-serif" font-size="16.877" font-style="italic">
+  <text x="420" y="386.55" fill="#333333" text-anchor="end"><tspan x="420" y="386.55">Internal Bus</tspan></text>
+  <text x="560" y="436.55" fill="#b45309" text-anchor="middle"><tspan x="560" y="436.55">Clock signal</tspan></text>
+  <text x="560" y="396.55" fill="#005500" text-anchor="middle"><tspan x="560" y="396.55">Control signals</tspan></text>
+  <text x="800" y="350.55" fill="#005500"><tspan x="800" y="350.55">op</tspan></text>
+  <text x="800" y="136.55" fill="#aa0000" text-anchor="middle"><tspan x="800" y="136.55">result</tspan></text>
+  <text x="800" y="76.55" fill="#aa0000" text-anchor="middle"><tspan x="800" y="76.55">flags</tspan></text>
+  <text x="312" y="582.55" fill="#333333"><tspan x="312" y="582.55">Data Bus</tspan></text>
+  <text x="572" y="582.55" fill="#333333"><tspan x="572" y="582.55">Address Bus</tspan></text>
  </g>
  <g>
   <path d="m33.333 30h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="52.530602" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="52.530602">Address of next</tspan><tspan x="100" y="77.224998">instruction</tspan></text>
+  <text x="100" y="52.5306" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="100" y="52.5306">Address of next</tspan><tspan x="100" y="77.225">instruction</tspan></text>
  </g>
  <g>
   <path d="m33.333 110h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="132.53101" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="132.53101">Current instruction</tspan><tspan x="100" y="157.22501">(opcode &amp; operand)</tspan></text>
+  <text x="100" y="132.531" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="100" y="132.531">Current instruction</tspan><tspan x="100" y="157.225">(opcode &amp; operand)</tspan></text>
  </g>
  <g>
   <path d="m33.333 486.96h133.33c18.409 0 33.333 17.032 33.333 38.042s-14.924 38.041-33.333 38.041h-133.33c-18.41 0-33.333-17.031-33.333-38.041s14.924-38.042 33.333-38.042z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="510.18301" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="510.18301">Word to</tspan><tspan x="100" y="534.87701">read or write</tspan><tspan x="100" y="559.57202">to memory</tspan></text>
+  <text x="100" y="510.183" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="100" y="510.183">Word to</tspan><tspan x="100" y="534.877">read or write</tspan><tspan x="100" y="559.572">to memory</tspan></text>
  </g>
  <g>
   <path d="m693.33 0h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.409 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="760" y="22.5306" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="760" y="22.5306">Carry, Zero,</tspan><tspan x="760" y="47.224998">Sign, Overflow</tspan></text>
+  <text x="760" y="22.5306" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="760" y="22.5306">Carry, Zero,</tspan><tspan x="760" y="47.225">Sign, Overflow</tspan></text>
  </g>
  <g>
   <path d="m693.33 486.96h133.33c18.409 0 33.333 17.032 33.333 38.042s-14.924 38.041-33.333 38.041h-133.33c-18.409 0-33.333-17.031-33.333-38.041s14.924-38.042 33.333-38.042z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="760" y="510.18301" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="760" y="510.18301">Memory</tspan><tspan x="760" y="534.87701">address to</tspan><tspan x="760" y="559.57202">read or write</tspan></text>
+  <text x="760" y="510.183" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="760" y="510.183">Memory</tspan><tspan x="760" y="534.877">address to</tspan><tspan x="760" y="559.572">read or write</tspan></text>
  </g>
  <g>
   <path d="m901.55 277.61h116.9c16.14 0 29.22 22.56 29.22 50.389s-13.08 50.389-29.22 50.389h-116.9c-16.141 0-29.225-22.56-29.225-50.389s13.084-50.389 29.225-50.389z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="959.99902" y="300.83701" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="959.99902" y="300.83701">Fetch</tspan><tspan x="959.99902" y="325.53101">Decode</tspan><tspan x="959.99902" y="350.22601">Manage exec</tspan><tspan x="959.99902" y="374.92001">Store results</tspan></text>
+  <text x="959.999" y="300.837" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="959.999" y="300.837">Fetch</tspan><tspan x="959.999" y="325.531">Decode</tspan><tspan x="959.999" y="350.226">Manage exec</tspan><tspan x="959.999" y="374.92">Store results</tspan></text>
  </g>
  <g>
   <path d="m33.333 190h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="212.53101" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="212.53101">Address of top</tspan><tspan x="100" y="237.22501">of the stack</tspan></text>
+  <text x="100" y="212.531" fill="#000000" font-family="sans-serif" font-size="19.756" font-style="italic" text-anchor="middle"><tspan x="100" y="212.531">Address of top</tspan><tspan x="100" y="237.225">of the stack</tspan></text>
  </g>
  <image x="110" y="380" width="86" height="86" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iaXNvLTg4NTktMSI/Pg0KPCEtLSBVcGxvYWRl
 ZCB0bzogU1ZHIFJlcG8sIHd3dy5zdmdyZXBvLmNvbSwgR2VuZXJhdG9yOiBTVkcgUmVwbyBNaXhl
