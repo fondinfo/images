@@ -1,110 +1,180 @@
-<svg width="53cm" height="30cm" version="1.1" viewBox="-3 17 1045 585" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
- <rect x="480" y="250" width="160" height="110" rx="0" ry="0" fill="#197ad8" stroke="#000" stroke-width="2"/>
- <g stroke="#000" stroke-width="2">
-  <polyline points="620.59 81.111 780 81.111 780 220 780.26 220" fill="none"/>
-  <polygon points="780.26 220 777.76 215 787.76 220 777.76 225" fill-rule="evenodd"/>
+<svg width="53cm" height="30cm" version="1.1" viewBox="-3 -3 1053 588" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <g fill="none" stroke="#222">
+  <line x1="430" x2="430" y1="60" y2="510" stroke-width="6"/>
+  <g stroke-width="2">
+   <line x1="360" x2="430" y1="60" y2="60"/>
+   <line x1="360" x2="430" y1="140" y2="140"/>
+   <line x1="360" x2="430" y1="220" y2="220"/>
+   <line x1="360" x2="430" y1="300" y2="300"/>
+   <line x1="360" x2="430" y1="500" y2="500"/>
+   <line x1="430" x2="500" y1="60" y2="60"/>
+   <line x1="430" x2="500" y1="160" y2="160"/>
+   <line x1="430" x2="480" y1="270" y2="270"/>
+   <line x1="430" x2="500" y1="500" y2="500"/>
+  </g>
  </g>
- <line x1="780" x2="780" y1="260" y2="400" fill="none" stroke="#000" stroke-width="6"/>
+ <rect x="422" y="412" width="16" height="16" rx="0" ry="0" fill="#fff" stroke="#fff" stroke-width="2"/>
+ <g stroke="#d97706" stroke-width="3">
+  <line x1="360" x2="688.46" y1="420" y2="420" fill="none"/>
+  <polygon points="688.46 420 685.96 416 695.96 420 685.96 424" fill="#d97706" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#050" stroke-width="2.4">
+  <line x1="780" x2="780" y1="400" y2="270.73" fill="none" stroke-dasharray="8"/>
+  <polygon points="780 270.73 776 273.23 780 263.23 784 273.23" fill="#050" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#050" stroke-width="2.4">
+  <polyline points="730 400 730 380 446.73 380" fill="none" stroke-dasharray="8"/>
+  <polygon points="446.73 380 449.23 384 439.23 380 449.23 376" fill="#050" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#a00" stroke-width="2.4">
+  <line x1="620" x2="689.27" y1="160" y2="160" fill="none"/>
+  <polygon points="689.27 160 686.77 156 696.77 160 686.77 164" fill="#a00" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#a00" stroke-width="2.4">
+  <line x1="640" x2="689.27" y1="270" y2="270" fill="none"/>
+  <polygon points="689.27 270 686.77 266 696.77 270 686.77 274" fill="#a00" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#a00" stroke-width="2.4">
+  <polyline points="860 215 870 215 870 120 560 120 560 129.27" fill="none"/>
+  <polygon points="560 129.27 564 126.77 560 136.77 556 126.77" fill="#a00" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#a00" stroke-width="2.4">
+  <polyline points="870 120 870 60 630.73 60" fill="none"/>
+  <polygon points="630.73 60 633.23 64 623.23 60 633.23 56" fill="#a00" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#222" stroke-width="2.4">
+  <line x1="300" x2="300" y1="560.73" y2="573.27" fill="none"/>
+  <polygon points="300 560.73 296 563.23 300 553.23 304 563.23" fill="#222" fill-rule="evenodd"/>
+  <polygon points="300 573.27 304 570.77 300 580.77 296 570.77" fill="#222" fill-rule="evenodd"/>
+ </g>
+ <g stroke="#222" stroke-width="2.4">
+  <line x1="560" x2="560" y1="550" y2="573.27" fill="none"/>
+  <polygon points="560 573.27 564 570.77 560 580.77 556 570.77" fill="#222" fill-rule="evenodd"/>
+ </g>
+ <g fill="none" stroke="#000" stroke-dasharray="8" stroke-width="2">
+  <line x1="200" x2="240" y1="55" y2="60"/>
+  <line x1="200" x2="240" y1="135" y2="140"/>
+  <line x1="200" x2="240" y1="215" y2="220"/>
+  <line x1="200" x2="240" y1="520" y2="500"/>
+  <line x1="660" x2="620" y1="35" y2="50"/>
+  <line x1="660" x2="620" y1="520" y2="500"/>
+  <line x1="880" x2="840" y1="370" y2="400"/>
+ </g>
+ <rect x="480" y="220" width="160" height="110" rx="0" ry="0" fill="#197ad8" stroke="#000" stroke-width="2"/>
  <g>
-  <rect x="240" y="100" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="131.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="131.14999">PC</tspan></text>
+  <rect x="240" y="38.889" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="300" y="70.038803" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="70.038803">PC</tspan></text>
  </g>
  <g>
-  <rect x="240" y="200" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="231.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="231.14999">IR</tspan></text>
+  <rect x="240" y="118.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="300" y="150.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="150.039">IR</tspan></text>
  </g>
  <g>
-  <rect x="240" y="300" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="331.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="331.14999">IRR</tspan></text>
+  <rect x="240" y="278.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="300" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="310.03799">IRR</tspan></text>
  </g>
  <g>
-  <path d="m226.67 400h106.67c14.728 0 26.667 8.954 26.667 20s-11.939 20-26.667 20h-106.67c-14.728 0-26.667-8.954-26.667-20s11.939-20 26.667-20z" fill="#ffa500" fill-rule="evenodd" stroke="#000"/>
-  <text x="280" y="431.289" fill="#000000" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="280" y="431.289">Clock</tspan></text>
+  <rect x="240" y="478.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="300" y="510.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="510.03799">DR</tspan></text>
  </g>
  <g>
-  <rect x="240" y="480" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="300" y="511.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="511.14999">DR</tspan></text>
- </g>
- <g fill="none" stroke="#000" stroke-width="2">
-  <line x1="360" x2="430" y1="420" y2="420"/>
-  <line x1="360" x2="430" y1="121.11" y2="120"/>
-  <line x1="360" x2="430" y1="221.11" y2="220"/>
-  <line x1="360" x2="430" y1="321.11" y2="320"/>
-  <line x1="360" x2="420" y1="501.11" y2="500"/>
+  <rect x="240" y="198.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="300" y="230.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="300" y="230.039">SP</tspan></text>
  </g>
  <g>
-  <rect x="500" y="60" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="91.150002" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="91.150002">SR</tspan></text>
+  <path d="m243.33 400h93.334c12.886 0 23.333 8.954 23.333 20s-10.447 20-23.333 20h-93.334c-12.886 0-23.333-8.954-23.333-20s10.447-20 23.333-20z" fill="#ffa500" fill-rule="evenodd" stroke="#000"/>
+  <text x="290" y="431.289" fill="#000000" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="290" y="431.289">Clock</tspan></text>
  </g>
  <g>
-  <rect x="500" y="160" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="191.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="191.14999">ACC</tspan></text>
+  <rect x="500" y="38.889" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="560" y="70.038803" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="70.038803">SR</tspan></text>
  </g>
  <g>
-  <rect x="490" y="260" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="520" y="291.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="291.14999">R0</tspan></text>
+  <rect x="500" y="138.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="560" y="170.039" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="170.039">ACC</tspan></text>
  </g>
  <g>
-  <rect x="500" y="479.5" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="560" y="510.64999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="510.64999">AR</tspan></text>
+  <rect x="490" y="228.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="520" y="260.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="260.03799">R0</tspan></text>
  </g>
- <g fill="none" stroke="#000" stroke-width="2">
-  <line x1="430" x2="500" y1="80" y2="81.111"/>
-  <line x1="430" x2="500" y1="180" y2="181.11"/>
-  <line x1="430" x2="480" y1="280" y2="280"/>
-  <line x1="420" x2="500" y1="500" y2="500.61"/>
+ <g>
+  <rect x="570" y="228.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="600" y="260.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="260.03799">R1</tspan></text>
  </g>
- <polygon points="700 310 700 150 860 230" fill="#a00" fill-rule="evenodd" stroke="#000"/>
+ <g>
+  <rect x="490" y="278.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="520" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="310.03799">R2</tspan></text>
+ </g>
+ <g>
+  <rect x="570" y="278.89" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="600" y="310.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="310.03799">…</tspan></text>
+ </g>
+ <g>
+  <rect x="500" y="478.89" width="120" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
+  <text x="560" y="510.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="560" y="510.03799">AR</tspan></text>
+ </g>
+ <polygon points="860 215 700 300 700 130" fill="#a00" fill-rule="evenodd" stroke="#000"/>
+ <text x="760" y="228.75" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="760" y="228.75">ALU</tspan></text>
+ <g>
+  <rect x="700" y="399.39" width="160" height="41.222" rx="4" ry="4" fill="#050" stroke="#000"/>
+  <text x="780" y="430.03799" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="780" y="430.03799">CU</tspan></text>
+ </g>
  <g fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle">
-  <text x="300" y="167.675"><tspan x="300" y="167.675">Program Counter</tspan></text>
-  <text x="300" y="367.67499"><tspan x="300" y="367.67499">Interrupt Request Reg</tspan></text>
-  <text x="300" y="267.67499"><tspan x="300" y="267.67499">Instruction Reg</tspan></text>
+  <text x="300" y="107.675"><tspan x="300" y="107.675">Program Counter</tspan></text>
+  <text x="300" y="187.675"><tspan x="300" y="187.675">Instruction Reg</tspan></text>
+  <text x="300" y="347.67499"><tspan x="300" y="347.67499">Interrupt Request Reg</tspan></text>
   <text x="300" y="547.67499"><tspan x="300" y="547.67499">Data Reg</tspan></text>
+  <text x="560" y="107.675"><tspan x="560" y="107.675">Status Reg</tspan></text>
+  <text x="560" y="207.675"><tspan x="560" y="207.675">Accumulator</tspan></text>
+  <text x="560" y="357.67499"><tspan x="560" y="357.67499">General Purpose Regs</tspan></text>
   <text x="560" y="547.67499"><tspan x="560" y="547.67499">Addr Reg</tspan></text>
-  <text x="560" y="387.67499"><tspan x="560" y="387.67499">General Purpose Regs</tspan></text>
+  <text x="780" y="467.67499"><tspan x="780" y="467.67499">Control Unit</tspan></text>
+  <text x="960" y="215.328"><tspan x="960" y="215.328">Arithmetic</tspan><tspan x="960" y="240.022">Logic Unit</tspan></text>
+  <text x="300" y="267.67499"><tspan x="300" y="267.67499">Stack Pointer</tspan></text>
  </g>
- <text x="770" y="238.75" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="770" y="238.75">ALU</tspan></text>
- <text x="560" y="127.675" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="560" y="127.675">Status Reg</tspan></text>
- <g fill="none" stroke="#000">
-  <line x1="430" x2="700" y1="420" y2="420.61" stroke-width="6"/>
-  <line x1="620" x2="700" y1="181.11" y2="180" stroke-width="2"/>
-  <line x1="640" x2="700" y1="280" y2="280" stroke-width="2"/>
- </g>
- <g>
-  <rect x="700" y="400" width="160" height="41.222" rx="4" ry="4" fill="#050" stroke="#000"/>
-  <text x="780" y="430.64999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="780" y="430.64999">CU</tspan></text>
- </g>
- <g fill="none" stroke="#000" stroke-dasharray="10" stroke-width="2">
-  <line x1="167.78" x2="241.17" y1="72.329" y2="101.17"/>
-  <line x1="183.95" x2="240" y1="524.69" y2="501.11"/>
-  <line x1="676.31" x2="620" y1="524.5" y2="500.61"/>
-  <line x1="859.41" x2="820" y1="377.18" y2="400"/>
-  <line x1="453.52" x2="499" y1="62.255" y2="70.309"/>
- </g>
- <text x="780" y="467.67499" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="780" y="467.67499">Control Unit</tspan></text>
- <text x="920" y="225.328" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="920" y="225.328">Arithmetic</tspan><tspan x="920" y="250.022">Logic Unit</tspan></text>
- <line x1="430" x2="430" y1="80" y2="500" fill="none" stroke="#000" stroke-width="6"/>
- <g>
-  <path d="m33.333 20h133.33c18.409 0 33.333 11.504 33.333 25.694 0 14.191-14.924 25.694-33.333 25.694h-133.33c-18.41 0-33.333-11.504-33.333-25.694 0-14.191 14.924-25.694 33.333-25.694z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="43.224998" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="43.224998">Address of next</tspan><tspan x="100" y="67.919403">instruction</tspan></text>
+ <g font-family="sans-serif" font-style="italic">
+  <g text-anchor="middle">
+   <text x="384" y="460.82501" fill="#333333" font-size="12.48px"><tspan x="384" y="460.82501">Internal Bus</tspan></text>
+   <text x="560" y="434.82501" fill="#b45309" font-size="12.48px"><tspan x="560" y="434.82501">Clock signal</tspan></text>
+   <text x="560" y="394.64999" fill="#005500" font-size="12px"><tspan x="560" y="394.64999">Control signals</tspan></text>
+  </g>
+  <g font-size="12.48px">
+   <text x="800" y="348.82501" fill="#005500"><tspan x="800" y="348.82501">op</tspan></text>
+   <text x="800" y="134.825" fill="#aa0000" text-anchor="middle"><tspan x="800" y="134.825">result</tspan></text>
+   <text x="800" y="74.824997" fill="#aa0000" text-anchor="middle"><tspan x="800" y="74.824997">flags</tspan></text>
+  </g>
+  <text x="312" y="580.65002" fill="#333333" font-size="12px"><tspan x="312" y="580.65002">Data Bus</tspan></text>
+  <text x="572" y="580.65002" fill="#333333" font-size="12px"><tspan x="572" y="580.65002">Address Bus</tspan></text>
  </g>
  <g>
-  <path d="m293.33 20h133.33c18.409 0 33.333 11.504 33.333 25.694 0 14.191-14.924 25.694-33.333 25.694h-133.33c-18.409 0-33.333-11.504-33.333-25.694 0-14.191 14.924-25.694 33.333-25.694z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="360" y="43.224998" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="360" y="43.224998">Carry, Zero,</tspan><tspan x="360" y="67.919403">Sign, Overflow</tspan></text>
+  <path d="m33.333 30h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="100" y="52.530602" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="52.530602">Address of next</tspan><tspan x="100" y="77.224998">instruction</tspan></text>
  </g>
  <g>
-  <path d="m33.333 520h133.33c18.409 0 33.333 17.909 33.333 40s-14.924 40-33.333 40h-133.33c-18.41 0-33.333-17.909-33.333-40s14.924-40 33.333-40z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="545.18298" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="545.18298">Word to</tspan><tspan x="100" y="569.87799">read or write</tspan><tspan x="100" y="594.57202">to memory</tspan></text>
+  <path d="m33.333 110h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="100" y="132.53101" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="132.53101">Current instruction</tspan><tspan x="100" y="157.22501">(opcode &amp; operand)</tspan></text>
  </g>
  <g>
-  <path d="m693.33 520h133.33c18.409 0 33.333 17.909 33.333 40s-14.924 40-33.333 40h-133.33c-18.409 0-33.333-17.909-33.333-40s14.924-40 33.333-40z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="760" y="545.18298" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="760" y="545.18298">Memory</tspan><tspan x="760" y="569.87799">address to</tspan><tspan x="760" y="594.57202">read or write</tspan></text>
+  <path d="m33.333 486.96h133.33c18.409 0 33.333 17.032 33.333 38.042s-14.924 38.041-33.333 38.041h-133.33c-18.41 0-33.333-17.031-33.333-38.041s14.924-38.042 33.333-38.042z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="100" y="510.18301" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="510.18301">Word to</tspan><tspan x="100" y="534.87701">read or write</tspan><tspan x="100" y="559.57202">to memory</tspan></text>
  </g>
  <g>
-  <path d="m873.4 280h133.6c18.45 0 33.4 22.56 33.4 50.389s-14.95 50.389-33.4 50.389h-133.6c-18.446 0-33.4-22.56-33.4-50.389s14.954-50.389 33.4-50.389z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="940.20001" y="303.22501" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="940.20001" y="303.22501">Fetch</tspan><tspan x="940.20001" y="327.91901">Decode</tspan><tspan x="940.20001" y="352.61401">Manage exec</tspan><tspan x="940.20001" y="377.30801">Store results</tspan></text>
+  <path d="m693.33 0h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.409 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="760" y="22.5306" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="760" y="22.5306">Carry, Zero,</tspan><tspan x="760" y="47.224998">Sign, Overflow</tspan></text>
  </g>
- <image x="110" y="380" width="87.36" height="87.36" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iaXNvLTg4NTktMSI/Pg0KPCEtLSBVcGxvYWRl
+ <g>
+  <path d="m693.33 486.96h133.33c18.409 0 33.333 17.032 33.333 38.042s-14.924 38.041-33.333 38.041h-133.33c-18.409 0-33.333-17.031-33.333-38.041s14.924-38.042 33.333-38.042z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="760" y="510.18301" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="760" y="510.18301">Memory</tspan><tspan x="760" y="534.87701">address to</tspan><tspan x="760" y="559.57202">read or write</tspan></text>
+ </g>
+ <g>
+  <path d="m901.55 277.61h116.9c16.14 0 29.22 22.56 29.22 50.389s-13.08 50.389-29.22 50.389h-116.9c-16.141 0-29.225-22.56-29.225-50.389s13.084-50.389 29.225-50.389z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="959.99902" y="300.83701" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="959.99902" y="300.83701">Fetch</tspan><tspan x="959.99902" y="325.53101">Decode</tspan><tspan x="959.99902" y="350.22601">Manage exec</tspan><tspan x="959.99902" y="374.92001">Store results</tspan></text>
+ </g>
+ <g>
+  <path d="m33.333 190h133.33c18.409 0 33.333 11.193 33.333 25s-14.924 25-33.333 25h-133.33c-18.41 0-33.333-11.193-33.333-25s14.924-25 33.333-25z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
+  <text x="100" y="212.53101" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="212.53101">Address of top</tspan><tspan x="100" y="237.22501">of the stack</tspan></text>
+ </g>
+ <image x="110" y="380" width="86" height="86" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iaXNvLTg4NTktMSI/Pg0KPCEtLSBVcGxvYWRl
 ZCB0bzogU1ZHIFJlcG8sIHd3dy5zdmdyZXBvLmNvbSwgR2VuZXJhdG9yOiBTVkcgUmVwbyBNaXhl
 ciBUb29scyAtLT4NCjxzdmcgaGVpZ2h0PSI4MDBweCIgd2lkdGg9IjgwMHB4IiB2ZXJzaW9uPSIx
 LjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5z
@@ -155,96 +225,117 @@ LjgiIHI9IjI5LjYiLz4NCjxwYXRoIHN0eWxlPSJmaWxsOiNGRjdBMTc7IiBkPSJNMzg3LjIsMTky
 LjhjMCwxNi0xMi44LDI5LjYtMjkuNiwyOS42Yy0xNiwwLTI5LjYtMTIuOC0yOS42LTI5LjYiLz4N
 Cjwvc3ZnPg==
 "/>
- <image x="790" y="50" width="163.75" height="163.75" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iODAwcHgi
-IGhlaWdodD0iODAwcHgiIHZlcnNpb249IjEuMSIgdmlld0JveD0iMCAwIDQ5NiA0OTYiIHhtbDpz
-cGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+Cgo8cGF0
-aCBkPSJtNzEuNiAyOTMgNC44IDAuNmMxOC42LTEuNyA4My44LTguOCA4OC4zLTkuMyA5LjYtMC45
-IDEwLjItMy4yIDEwLjItMy4ydi01NC41bC03OC45IDMuOXYxOXMwIDE2LjQtMTQuOCAxOC4zbC01
-LjYgMC42cy00IDEuMi00IDUuNnYxOXoiIGZpbGw9IiMzODM4MzgiLz4KPHBhdGggZD0ibTcxLjYg
-MjkzIDQuOCAwLjZjMTguNi0xLjcgODMuOC04LjggODguMy05LjMgOS42LTAuOSAxMC4yLTMuMiAx
-MC4yLTMuMmwtNzQuMS01MC00LjgtMC42djE5czAgMTYuNC0xNC44IDE4LjNsLTUuNiAwLjZzLTQg
-MS4yLTQgNS42djE5eiIgZmlsbD0iIzJCMkEyQSIvPgo8cGF0aCBkPSJtNzYuNCAyOTNzODcuOC04
-LjIgOTMuMS04LjdjOS42LTAuOSAxMC4yLTMuMiAxMC4yLTMuMnYtNTUuN3MtMi44IDEuNS04LjYg
-MS41bC03MC4yIDMuNnYxOXMwIDE2LjQtMTQuOCAxOC4zbC01LjYgMC42cy00IDEuMi00IDUuNmMt
-MC4xIDQuMy0wLjEgMTktMC4xIDE5eiIgZmlsbD0iIzQyNDI0MiIvPgo8cG9seWdvbiBwb2ludHM9
-IjIwOSAzMTMgNzYuMyAyNzcgNzYuMyAyNzQgMjE0IDMwOCIgZmlsbD0iI0M5QzlDNSIvPgo8cG9s
-eWdvbiBwb2ludHM9IjIwMSAzMDggNzYuMyAyNzcgNzYuMyAyODcgMjAxIDMyMCIgZmlsbD0iIzE5
-MTkxOSIvPgo8cG9seWdvbiBwb2ludHM9IjIzOCAyOTggMTAxIDI3MCA3Ni4zIDI3NCAyMDkgMzA3
-IiBmaWxsPSIjRjJGMkVEIi8+Cjxwb2x5Z29uIHBvaW50cz0iMTE5IDMwMiAxMzAgMzc0IDEzNyAz
-NzcgMTQ2IDM3NCAxNTUgMzExIDEzOCAzMDciIGZpbGw9IiMzQTNBM0EiLz4KPHBvbHlnb24gcG9p
-bnRzPSIxMTkgMzAyIDEzMCAzNzQgMTM3IDM3NyAxMzggMzA3IiBmaWxsPSIjMTkxOTE5Ii8+Cjxw
-b2x5Z29uIHBvaW50cz0iMTMyIDM5MyAxMzAgMzc0IDEzNyAzNzcgMTQ2IDM3NCAxNDMgMzk0IDEz
-NyAzOTUiIGZpbGw9IiNBRjk2NTEiLz4KPHBvbHlnb24gcG9pbnRzPSIxMzIgMzkzIDEzMCAzNzQg
-MTM3IDM3NyAxMzcgMzk1IiBmaWxsPSIjOTk4MzNEIi8+Cjxwb2x5Z29uIHBvaW50cz0iMzM0IDI4
-MSAzNDQgMzUzIDM1MiAzNTYgMzYxIDM1MyAzNjkgMjkwIDM1MiAyODYiIGZpbGw9IiMzQTNBM0Ei
-Lz4KPHBvbHlnb24gcG9pbnRzPSIzMzQgMjgxIDM0NCAzNTMgMzUyIDM1NiAzNTIgMjg2IiBmaWxs
-PSIjMTkxOTE5Ii8+Cjxwb2x5Z29uIHBvaW50cz0iMzQ2IDM3MiAzNDQgMzUzIDM1MiAzNTYgMzYx
-IDM1MyAzNTggMzczIDM1MiAzNzQiIGZpbGw9IiNBRjk2NTEiLz4KPHBvbHlnb24gcG9pbnRzPSIz
-NDYgMzcyIDM0NCAzNTMgMzUyIDM1NiAzNTIgMzc0IiBmaWxsPSIjOTk4MzNEIi8+Cjxwb2x5Z29u
-IHBvaW50cz0iMTcwIDQwMCAxOTYgNDEwIDIxOCA0MDggMjE4IDQxNCAxOTUgNDE4IDE3MCA0MDci
-IGZpbGw9IiMzQTNBM0EiLz4KPHBvbHlnb24gcG9pbnRzPSIyMTggNDA4IDE5MiAzOTcgMTcwIDQw
-MCAxOTYgNDEwIiBmaWxsPSIjNDI0MjQyIi8+CjxnIGZpbGw9IiMyNjI2MjYiPgoJPHBvbHlnb24g
-cG9pbnRzPSIxNzAgNDAwIDE5NiA0MTAgMTk1IDQxOCAxNzAgNDA3Ii8+Cgk8cG9seWdvbiBwb2lu
-dHM9IjE4OCA0MDQgMTg0IDQwMiAxODQgMzIxIDE4OCAzMjEiLz4KPC9nPgo8cG9seWdvbiBwb2lu
-dHM9IjE5MyA0MDQgMTg4IDQwNCAxODggMzIxIDE5MyAzMjEiIGZpbGw9IiMzQTNBM0EiLz4KPHBv
-bHlnb24gcG9pbnRzPSIyMDAgNDA3IDE5NSA0MDUgMTk1IDMyNSAyMDAgMzI0IiBmaWxsPSIjMjYy
-NjI2Ii8+Cjxwb2x5Z29uIHBvaW50cz0iMjA0IDQwNyAyMDAgNDA3IDIwMCAzMjQgMjA0IDMyNCIg
-ZmlsbD0iIzNBM0EzQSIvPgo8cG9seWdvbiBwb2ludHM9IjIwNyAzMjIgNzEuNiAyODYgNzEuNiAy
-OTMgMjA3IDMyOCIgZmlsbD0iIzJCMkEyQSIvPgo8cGF0aCBkPSJtMTc1IDIyNiAxMTUtNC4zczI1
-LjUgMC45IDM3LjkgMS41YzAgMCA2NC40IDEuNCA2NC40IDYuOXYxOS44bC0xNzQtMTEuNC00NC0x
-Mi41eiIgZmlsbD0iIzIzMjMyMyIvPgo8cGF0aCBkPSJtMTcyIDIyNyAxMTUtNC4zczI1LjUgMC45
-IDM3LjggMS41YzAgMCA2NC40IDEuNCA2NC40IDYuOXYxOS44bC0xNzQtMTEuNC00My45LTEyLjV6
-IiBmaWxsPSIjNDcxNTE4Ii8+CjxnIGZpbGw9IiMxOTE5MTkiPgoJPHBvbHlnb24gcG9pbnRzPSIx
-MDEgMjMxIDIzMiAyNDkgMjMyIDI5NyAxMDEgMjcwIi8+Cgk8cGF0aCBkPSJtMzU1IDgxLjhjLTAu
-Ny0xLjQtNS4xLTEuNC01LjEtMS40bC02NS4zLTMuMi0xMTMgMTM0IDU0LjkgOC4xIDEyNy0xMzRz
-Mi4yLTEuOSAxLjUtMy41eiIvPgo8L2c+CjxwYXRoIGQ9Im0zMDggMjI0czMwLjUtMTUgNDQuMy0y
-N2MwIDAgNTIuNC0zNS41IDE3LTU2LTEzLjEtNy42LTQ3LTguMS00Ni41LTE4LjggMC4yLTUuNCAz
-MC45LTM3LjIgMzAuOS0zNy4ybC02NS43LTIuMy0xMDggMTI2IDUwLjcgMTUuOCA3Ny44LTAuM3oi
-IGZpbGw9IiMyODI4MjgiLz4KPHBhdGggZD0ibTIyNyAyMzYgNjguNC00LjVzOS40LTEuNCAxNi44
-IDEuNGwxNS41IDAuNnMyNC40IDAuNiAzNS4xLTAuM2MxMy45LTEuMiAyIDE2LjMgMiAxNi4zbC01
-Ni40IDEuNy04MS40LTE1LjJ6IiBmaWxsPSIjQzU1RjJFIi8+CjxwYXRoIGQ9Im0yNDIgMjQyIDUz
-LjYtMy43czkuNC0xLjQgMTYuOCAxLjRsMTUuNSA0LjdzMC4yIDIuMiAxMy45LTAuNCAyIDEzLjMg
-MiAxMy4zbC0zNS4yIDAuNi02Ni42LTE1Ljl6IiBmaWxsPSIjRjc4RjUwIi8+Cjxwb2x5Z29uIHBv
-aW50cz0iMjcyIDEyMyAzMDAgMTk5IDMwMSAyMDUgMzE2IDI0NSAzMjQgMjQ2IDMwNyAyMDMgMzA0
-IDE5OCAyNzQgMTIyIiBmaWxsPSIjMDQwOTBEIi8+Cjxwb2x5Z29uIHBvaW50cz0iMjc0IDEyMiAz
-MDIgMTk4IDMwMiAyMDQgMzE4IDI0NCAzMjUgMjQ1IDMwOCAyMDMgMzA1IDE5NyAyNzggMTIyIiBm
-aWxsPSIjNTg1ODU4Ii8+CjxwYXRoIGQ9Im0yMDEgMzI3IDYuMSAxLjZjMjMuNi0yLjIgMTA2LTEx
-LjIgMTEyLTExLjcgMTIuMi0xLjIgMTIuOS00LjEgMTIuOS00LjFsLTkzLjctNjMuMi02LjEtMC44
-djI0LjFzMCAyMC43LTE4LjggMjMuMWwtNyAwLjhzLTUuMSAxLjYtNS4xIDcgMC4xIDIzLjIgMC4x
-IDIzLjJ6IiBmaWxsPSIjMkIyQTJBIi8+CjxwYXRoIGQ9Im0zMzYgMjQzcy0wLjQtMS4zLTEuNy0y
-YzAgMC0xLjQtMS45IDAuNy0yLjQgMCAwIDgtMiAxNi4yLTIuNSAwIDAgMzkuNC0yLjUgNDAuMi01
-LjVsLTAuMSA1My41cy0wLjQgMy41LTI4LjQgNi44YzAgMC0yMi41IDIuOC0yNi45IDUuOXYtNTMu
-OHoiIGZpbGw9IiMyMzIzMjMiLz4KPHBhdGggZD0ibTMzNyAyNDNzLTAuNC0xLjMtMS43LTJjMCAw
-LTEuNC0xLjkgMC43LTIuNCAwIDAgOC0yIDE2LjItMi41IDAgMCAzOS40LTIuNSA0MC4yLTUuNWwt
-MC4xIDUzLjVzLTAuNCAzLjUtMjguNCA2LjhjMCAwLTIyLjUgMi44LTI2LjkgNS45di01My44eiIg
-ZmlsbD0iIzNBM0EzQSIvPgo8cGF0aCBkPSJtMjAxIDMyNyA2LjEgMS42YzIzLjYtMi4yIDEwNi0x
-MS4yIDExMi0xMS43IDEyLjItMS4yIDEyLjktNC4xIDEyLjktNC4xbDUuOS03MC4xLTUuOSAxLjIt
-OTkuNyA0Ljl2MjQuMXMwIDIwLjctMTguOCAyMy4xbC03IDAuOHMtNS4xIDEuNi01LjEgNyAwIDIz
-LjIgMCAyMy4yeiIgZmlsbD0iIzM4MzgzOCIvPgo8cG9seWdvbiBwb2ludHM9IjIzOCAzMjQgMjUy
-IDQxNiAyNjIgNDIwIDI3MiA0MTYgMjg3IDMwOCAyNjIgMzIwIiBmaWxsPSIjM0EzQTNBIi8+Cjxw
-b2x5Z29uIHBvaW50cz0iMjM4IDMyNCAyNTIgNDE2IDI2MiA0MjAgMjYyIDMxNyIgZmlsbD0iIzE5
-MTkxOSIvPgo8cGF0aCBkPSJtMjA3IDMyOHMxMTEtMTAuMyAxMTgtMTFjMTIuMi0xLjIgMTIuOS00
-LjEgMTIuOS00LjF2LTcwLjRzLTMuNSAxLjktMTAuOSAxLjlsLTg4LjggNC41djI0LjFzMCAyMC43
-LTE4LjggMjMuMWwtNyAwLjhzLTUuMSAxLjYtNS4xIDcgMCAyNC4xIDAgMjQuMXoiIGZpbGw9IiM0
-MjQyNDIiLz4KPHBvbHlnb24gcG9pbnRzPSIyMzIgMjQ5IDEwMSAyMzEgMTU2IDIyOCAzMDIgMjQ1
-IiBmaWxsPSIjMkQyRDJEIi8+CjxwYXRoIGQ9Im0xNjAgMjMyIDEyLjMtMjYuMnM0MS4xLTguMiA3
-My43IDlsLTkgMjcuOC03Ny0xMC42eiIgZmlsbD0iIzE5MTkxOSIvPgo8cG9seWdvbiBwb2ludHM9
-IjI1NCA0NDEgMjUyIDQxNiAyNjIgNDIwIDI3MiA0MTYgMjY4IDQ0MSAyNjEgNDQzIiBmaWxsPSIj
-QUY5NjUxIi8+Cjxwb2x5Z29uIHBvaW50cz0iMjU0IDQ0MSAyNTIgNDE2IDI2MiA0MjAgMjYxIDQ0
-MyIgZmlsbD0iIzk5ODMzRCIvPgo8cG9seWdvbiBwb2ludHM9IjE2MiA0MDYgMTY2IDQwNyAxNzcg
-NDA1IDE3NyA0MDcgMTY1IDQwOSAxNjIgNDA4IiBmaWxsPSIjQUY5NjUxIi8+Cjxwb2x5Z29uIHBv
-aW50cz0iMTc3IDQwNSAxNzQgNDA0IDE2MiA0MDYgMTY2IDQwNyIgZmlsbD0iI0JDQTE1QyIvPgo8
-cG9seWdvbiBwb2ludHM9IjE2MiA0MDYgMTY2IDQwNyAxNjUgNDA5IDE2MiA0MDgiIGZpbGw9IiM5
-OTgzM0QiLz4KPHBvbHlnb24gcG9pbnRzPSIxNzggNDEyIDE4MSA0MTQgMTkzIDQxMiAxOTMgNDE0
-IDE4MSA0MTYgMTc4IDQxNCIgZmlsbD0iI0FGOTY1MSIvPgo8cG9seWdvbiBwb2ludHM9IjE5MyA0
-MTIgMTkwIDQxMSAxNzggNDEyIDE4MSA0MTQiIGZpbGw9IiNCQ0ExNUMiLz4KPHBvbHlnb24gcG9p
-bnRzPSIxNzggNDEyIDE4MSA0MTQgMTgxIDQxNiAxNzggNDE0IiBmaWxsPSIjOTk4MzNEIi8+Cjxw
-b2x5Z29uIHBvaW50cz0iMTcwIDQwOSAxNzMgNDEwIDE4NSA0MDkgMTg1IDQxMCAxNzMgNDEyIDE3
-MCA0MTEiIGZpbGw9IiNBRjk2NTEiLz4KPHBvbHlnb24gcG9pbnRzPSIxODUgNDA5IDE4MiA0MDgg
-MTcwIDQwOSAxNzMgNDEwIiBmaWxsPSIjQkNBMTVDIi8+Cjxwb2x5Z29uIHBvaW50cz0iMTcwIDQw
-OSAxNzMgNDEwIDE3MyA0MTIgMTcwIDQxMSIgZmlsbD0iIzk5ODMzRCIvPgo8L3N2Zz4K
+ <image x="880" y="20" width="170" height="170" xlink:href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTE3LjQyIiBoZWlnaHQ9IjU5MCIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIw
+IDAgMzIwLjggMzY1LjgiIHhtbDpzcGFjZT0icHJlc2VydmUiIHhtbG5zPSJodHRwOi8vd3d3Lncz
+Lm9yZy8yMDAwL3N2ZyI+Cgo8cGF0aCBkPSJtMCAyMTUuOCA0LjggMC42YzE4LjYtMS43IDgzLjgt
+OC44IDg4LjMtOS4zIDkuNi0wLjkgMTAuMi0zLjIgMTAuMi0zLjJ2LTU0LjVsLTc4LjkgMy45djE5
+czAgMTYuNC0xNC44IDE4LjNsLTUuNiAwLjZzLTQgMS4yLTQgNS42eiIgZmlsbD0iIzM4MzgzOCIv
+Pgo8cGF0aCBkPSJtMCAyMTUuOCA0LjggMC42YzE4LjYtMS43IDgzLjgtOC44IDg4LjMtOS4zIDku
+Ni0wLjkgMTAuMi0zLjIgMTAuMi0zLjJsLTc0LjEtNTAtNC44LTAuNnYxOXMwIDE2LjQtMTQuOCAx
+OC4zbC01LjYgMC42cy00IDEuMi00IDUuNnoiIGZpbGw9IiMyYjJhMmEiLz4KPHBhdGggZD0ibTQu
+OCAyMTUuOHM4Ny44LTguMiA5My4xLTguN2M5LjYtMC45IDEwLjItMy4yIDEwLjItMy4ydi01NS43
+cy0yLjggMS41LTguNiAxLjVsLTcwLjIgMy42djE5czAgMTYuNC0xNC44IDE4LjNsLTUuNiAwLjZz
+LTQgMS4yLTQgNS42Yy0wLjEgNC4zLTAuMSAxOS0wLjEgMTl6IiBmaWxsPSIjNDI0MjQyIi8+Cjxw
+b2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSI3Ni4zIDI3
+NyA3Ni4zIDI3NCAyMTQgMzA4IDIwOSAzMTMiIGZpbGw9IiNjOWM5YzUiLz4KPHBvbHlnb24gdHJh
+bnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBwb2ludHM9Ijc2LjMgMjc3IDc2LjMgMjg3
+IDIwMSAzMjAgMjAxIDMwOCIgZmlsbD0iIzE5MTkxOSIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRy
+YW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMTAxIDI3MCA3Ni4zIDI3NCAyMDkgMzA3IDIz
+OCAyOTgiIGZpbGw9IiNmMmYyZWQiLz4KPHBvbHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcx
+LjYsLTc3LjIpIiBwb2ludHM9IjEzOCAzMDcgMTE5IDMwMiAxMzAgMzc0IDEzNyAzNzcgMTQ2IDM3
+NCAxNTUgMzExIiBmaWxsPSIjM2EzYTNhIi8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRl
+KC03MS42LC03Ny4yKSIgcG9pbnRzPSIxMzAgMzc0IDEzNyAzNzcgMTM4IDMwNyAxMTkgMzAyIiBm
+aWxsPSIjMTkxOTE5Ii8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4y
+KSIgcG9pbnRzPSIxMzcgMzk1IDEzMiAzOTMgMTMwIDM3NCAxMzcgMzc3IDE0NiAzNzQgMTQzIDM5
+NCIgZmlsbD0iI2FmOTY1MSIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwt
+NzcuMikiIHBvaW50cz0iMTMwIDM3NCAxMzcgMzc3IDEzNyAzOTUgMTMyIDM5MyIgZmlsbD0iIzk5
+ODMzZCIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50
+cz0iMzUyIDI4NiAzMzQgMjgxIDM0NCAzNTMgMzUyIDM1NiAzNjEgMzUzIDM2OSAyOTAiIGZpbGw9
+IiMzYTNhM2EiLz4KPHBvbHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBw
+b2ludHM9IjM0NCAzNTMgMzUyIDM1NiAzNTIgMjg2IDMzNCAyODEiIGZpbGw9IiMxOTE5MTkiLz4K
+PHBvbHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBwb2ludHM9IjM1MiAz
+NzQgMzQ2IDM3MiAzNDQgMzUzIDM1MiAzNTYgMzYxIDM1MyAzNTggMzczIiBmaWxsPSIjYWY5NjUx
+Ii8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIz
+NDQgMzUzIDM1MiAzNTYgMzUyIDM3NCAzNDYgMzcyIiBmaWxsPSIjOTk4MzNkIi8+Cjxwb2x5Z29u
+IHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIxNzAgNDA3IDE3MCA0
+MDAgMTk2IDQxMCAyMTggNDA4IDIxOCA0MTQgMTk1IDQxOCIgZmlsbD0iIzNhM2EzYSIvPgo8cG9s
+eWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMTkyIDM5NyAx
+NzAgNDAwIDE5NiA0MTAgMjE4IDQwOCIgZmlsbD0iIzQyNDI0MiIvPgo8ZyB0cmFuc2Zvcm09InRy
+YW5zbGF0ZSgtNzEuNiwtNzcuMikiIGZpbGw9IiMyNjI2MjYiPgoJPHBvbHlnb24gcG9pbnRzPSIx
+OTYgNDEwIDE5NSA0MTggMTcwIDQwNyAxNzAgNDAwIi8+Cgk8cG9seWdvbiBwb2ludHM9IjE4NCA0
+MDIgMTg0IDMyMSAxODggMzIxIDE4OCA0MDQiLz4KPC9nPgo8cG9seWdvbiB0cmFuc2Zvcm09InRy
+YW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMTg4IDQwNCAxODggMzIxIDE5MyAzMjEgMTkz
+IDQwNCIgZmlsbD0iIzNhM2EzYSIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEu
+NiwtNzcuMikiIHBvaW50cz0iMTk1IDQwNSAxOTUgMzI1IDIwMCAzMjQgMjAwIDQwNyIgZmlsbD0i
+IzI2MjYyNiIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBv
+aW50cz0iMjAwIDQwNyAyMDAgMzI0IDIwNCAzMjQgMjA0IDQwNyIgZmlsbD0iIzNhM2EzYSIvPgo8
+cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iNzEuNiAy
+ODYgNzEuNiAyOTMgMjA3IDMyOCAyMDcgMzIyIiBmaWxsPSIjMmIyYTJhIi8+CjxwYXRoIGQ9Im0x
+MDMuNCAxNDguOCAxMTUtNC4zczI1LjUgMC45IDM3LjkgMS41YzAgMCA2NC40IDEuNCA2NC40IDYu
+OXYxOS44bC0xNzQtMTEuNC00NC0xMi41eiIgZmlsbD0iIzIzMjMyMyIvPgo8cGF0aCBkPSJtMTAw
+LjQgMTQ5LjggMTE1LTQuM3MyNS41IDAuOSAzNy44IDEuNWMwIDAgNjQuNCAxLjQgNjQuNCA2Ljl2
+MTkuOGwtMTc0LTExLjQtNDMuOS0xMi41eiIgZmlsbD0iIzQ3MTUxOCIvPgo8ZyB0cmFuc2Zvcm09
+InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIGZpbGw9IiMxOTE5MTkiPgoJPHBvbHlnb24gcG9pbnRz
+PSIyMzIgMjQ5IDIzMiAyOTcgMTAxIDI3MCAxMDEgMjMxIi8+Cgk8cGF0aCBkPSJtMzU1IDgxLjhj
+LTAuNy0xLjQtNS4xLTEuNC01LjEtMS40bC02NS4zLTMuMi0xMTMgMTM0IDU0LjkgOC4xIDEyNy0x
+MzRzMi4yLTEuOSAxLjUtMy41eiIvPgo8L2c+CjxwYXRoIGQ9Im0yMzYuNCAxNDYuOHMzMC41LTE1
+IDQ0LjMtMjdjMCAwIDUyLjQtMzUuNSAxNy01Ni0xMy4xLTcuNi00Ny04LjEtNDYuNS0xOC44IDAu
+Mi01LjQgMzAuOS0zNy4yIDMwLjktMzcuMmwtNjUuNy0yLjMtMTA4IDEyNiA1MC43IDE1LjggNzcu
+OC0wLjN6IiBmaWxsPSIjMjgyODI4Ii8+CjxwYXRoIGQ9Im0xNTUuNCAxNTguOCA2OC40LTQuNXM5
+LjQtMS40IDE2LjggMS40bDE1LjUgMC42czI0LjQgMC42IDM1LjEtMC4zYzEzLjktMS4yIDIgMTYu
+MyAyIDE2LjNsLTU2LjQgMS43eiIgZmlsbD0iI2M1NWYyZSIvPgo8cGF0aCBkPSJtMTcwLjQgMTY0
+LjggNTMuNi0zLjdzOS40LTEuNCAxNi44IDEuNGwxNS41IDQuN3MwLjIgMi4yIDEzLjktMC40IDIg
+MTMuMyAyIDEzLjNsLTM1LjIgMC42eiIgZmlsbD0iI2Y3OGY1MCIvPgo8cG9seWdvbiB0cmFuc2Zv
+cm09InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMzA3IDIwMyAzMDQgMTk4IDI3NCAx
+MjIgMjcyIDEyMyAzMDAgMTk5IDMwMSAyMDUgMzE2IDI0NSAzMjQgMjQ2IiBmaWxsPSIjMDQwOTBk
+Ii8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIz
+MDggMjAzIDMwNSAxOTcgMjc4IDEyMiAyNzQgMTIyIDMwMiAxOTggMzAyIDIwNCAzMTggMjQ0IDMy
+NSAyNDUiIGZpbGw9IiM1ODU4NTgiLz4KPHBhdGggZD0ibTEyOS40IDI0OS44IDYuMSAxLjZjMjMu
+Ni0yLjIgMTA2LTExLjIgMTEyLTExLjcgMTIuMi0xLjIgMTIuOS00LjEgMTIuOS00LjFsLTkzLjct
+NjMuMi02LjEtMC44djI0LjFzMCAyMC43LTE4LjggMjMuMWwtNyAwLjhzLTUuMSAxLjYtNS4xIDcg
+MC4xIDIzLjIgMC4xIDIzLjJ6IiBmaWxsPSIjMmIyYTJhIi8+CjxwYXRoIGQ9Im0yNjQuNCAxNjUu
+OHMtMC40LTEuMy0xLjctMmMwIDAtMS40LTEuOSAwLjctMi40IDAgMCA4LTIgMTYuMi0yLjUgMCAw
+IDM5LjQtMi41IDQwLjItNS41bC0wLjEgNTMuNXMtMC40IDMuNS0yOC40IDYuOGMwIDAtMjIuNSAy
+LjgtMjYuOSA1Ljl6IiBmaWxsPSIjMjMyMzIzIi8+CjxwYXRoIGQ9Im0yNjUuNCAxNjUuOHMtMC40
+LTEuMy0xLjctMmMwIDAtMS40LTEuOSAwLjctMi40IDAgMCA4LTIgMTYuMi0yLjUgMCAwIDM5LjQt
+Mi41IDQwLjItNS41bC0wLjEgNTMuNXMtMC40IDMuNS0yOC40IDYuOGMwIDAtMjIuNSAyLjgtMjYu
+OSA1Ljl6IiBmaWxsPSIjM2EzYTNhIi8+CjxwYXRoIGQ9Im0xMjkuNCAyNDkuOCA2LjEgMS42YzIz
+LjYtMi4yIDEwNi0xMS4yIDExMi0xMS43IDEyLjItMS4yIDEyLjktNC4xIDEyLjktNC4xbDUuOS03
+MC4xLTUuOSAxLjItOTkuNyA0Ljl2MjQuMXMwIDIwLjctMTguOCAyMy4xbC03IDAuOHMtNS4xIDEu
+Ni01LjEgN3YyMy4yeiIgZmlsbD0iIzM4MzgzOCIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5z
+bGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMjYyIDMyMCAyMzggMzI0IDI1MiA0MTYgMjYyIDQy
+MCAyNzIgNDE2IDI4NyAzMDgiIGZpbGw9IiMzYTNhM2EiLz4KPHBvbHlnb24gdHJhbnNmb3JtPSJ0
+cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBwb2ludHM9IjI1MiA0MTYgMjYyIDQyMCAyNjIgMzE3IDIz
+OCAzMjQiIGZpbGw9IiMxOTE5MTkiLz4KPHBhdGggZD0ibTEzNS40IDI1MC44czExMS0xMC4zIDEx
+OC0xMWMxMi4yLTEuMiAxMi45LTQuMSAxMi45LTQuMXYtNzAuNHMtMy41IDEuOS0xMC45IDEuOWwt
+ODguOCA0LjV2MjQuMXMwIDIwLjctMTguOCAyMy4xbC03IDAuOHMtNS4xIDEuNi01LjEgN3YyNC4x
+eiIgZmlsbD0iIzQyNDI0MiIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwt
+NzcuMikiIHBvaW50cz0iMTAxIDIzMSAxNTYgMjI4IDMwMiAyNDUgMjMyIDI0OSIgZmlsbD0iIzJk
+MmQyZCIvPgo8cGF0aCBkPSJtODguNCAxNTQuOCAxMi4zLTI2LjJzNDEuMS04LjIgNzMuNyA5bC05
+IDI3Ljh6IiBmaWxsPSIjMTkxOTE5Ii8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03
+MS42LC03Ny4yKSIgcG9pbnRzPSIyNjEgNDQzIDI1NCA0NDEgMjUyIDQxNiAyNjIgNDIwIDI3MiA0
+MTYgMjY4IDQ0MSIgZmlsbD0iI2FmOTY1MSIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0
+ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMjUyIDQxNiAyNjIgNDIwIDI2MSA0NDMgMjU0IDQ0MSIg
+ZmlsbD0iIzk5ODMzZCIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNzEuNiwtNzcu
+MikiIHBvaW50cz0iMTYyIDQwOCAxNjIgNDA2IDE2NiA0MDcgMTc3IDQwNSAxNzcgNDA3IDE2NSA0
+MDkiIGZpbGw9IiNhZjk2NTEiLz4KPHBvbHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYs
+LTc3LjIpIiBwb2ludHM9IjE3NCA0MDQgMTYyIDQwNiAxNjYgNDA3IDE3NyA0MDUiIGZpbGw9IiNi
+Y2ExNWMiLz4KPHBvbHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBwb2lu
+dHM9IjE2NiA0MDcgMTY1IDQwOSAxNjIgNDA4IDE2MiA0MDYiIGZpbGw9IiM5OTgzM2QiLz4KPHBv
+bHlnb24gdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTcxLjYsLTc3LjIpIiBwb2ludHM9IjE3OCA0MTQg
+MTc4IDQxMiAxODEgNDE0IDE5MyA0MTIgMTkzIDQxNCAxODEgNDE2IiBmaWxsPSIjYWY5NjUxIi8+
+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIxOTAg
+NDExIDE3OCA0MTIgMTgxIDQxNCAxOTMgNDEyIiBmaWxsPSIjYmNhMTVjIi8+Cjxwb2x5Z29uIHRy
+YW5zZm9ybT0idHJhbnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIxODEgNDE0IDE4MSA0MTYg
+MTc4IDQxNCAxNzggNDEyIiBmaWxsPSIjOTk4MzNkIi8+Cjxwb2x5Z29uIHRyYW5zZm9ybT0idHJh
+bnNsYXRlKC03MS42LC03Ny4yKSIgcG9pbnRzPSIxNzAgNDExIDE3MCA0MDkgMTczIDQxMCAxODUg
+NDA5IDE4NSA0MTAgMTczIDQxMiIgZmlsbD0iI2FmOTY1MSIvPgo8cG9seWdvbiB0cmFuc2Zvcm09
+InRyYW5zbGF0ZSgtNzEuNiwtNzcuMikiIHBvaW50cz0iMTgyIDQwOCAxNzAgNDA5IDE3MyA0MTAg
+MTg1IDQwOSIgZmlsbD0iI2JjYTE1YyIvPgo8cG9seWdvbiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgt
+NzEuNiwtNzcuMikiIHBvaW50cz0iMTczIDQxMCAxNzMgNDEyIDE3MCA0MTEgMTcwIDQwOSIgZmls
+bD0iIzk5ODMzZCIvPgo8L3N2Zz4K
 "/>
- <image x="870" y="390" width="160" height="160" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNTAwIiBo
+ <image x="880" y="410" width="150" height="150" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB3aWR0aD0iNTAwIiBo
 ZWlnaHQ9IjUwMCIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgMTMyIDEzMiIgeG1sbnM9Imh0
 dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KIDxnPgogIDxwYXRoIGQ9Im04Ni40IDQ1LjUtMjQu
 NSAyMS40cy04LjI3IDMuMzctMTMuNiAzLjUxYy01LjMxIDAuMTM4LTIwLjEtNS44Ny0yNC44LTcu
@@ -343,22 +434,4 @@ IDcuNDctMjUgMTEuMy05LjgxIDQuODUtMjAuOSAxMy45LTI1LjkgMjFsLTMuMTQgNC41MS04LjY4
 IDAuMDQyYy00Ljc3IDAuMDIzMi05LjMzIDAuMjkyLTEwLjEgMC41OTctMS4yNCAwLjQ3OC0xLjM3
 IDdlLTMgLTAuODY1LTMuMzd6Ii8+CiAgPC9nPgogPC9nPgo8L3N2Zz4K
 "/>
- <g>
-  <rect x="570" y="260" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="600" y="291.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="291.14999">R1</tspan></text>
- </g>
- <text x="560" y="227.675" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="560" y="227.675">Accumulator</tspan></text>
- <g>
-  <rect x="490" y="310" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="520" y="341.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="520" y="341.14999">R2</tspan></text>
- </g>
- <g>
-  <rect x="570" y="310" width="60" height="42.222" rx="4" ry="4" fill="#009" stroke="#7f7f7f" stroke-width="2"/>
-  <text x="600" y="341.14999" fill="#ffffff" font-family="sans-serif" font-size="22.578px" text-anchor="middle"><tspan x="600" y="341.14999">…</tspan></text>
- </g>
- <g>
-  <path d="m33.333 120h133.33c18.409 0 33.333 11.504 33.333 25.694 0 14.191-14.924 25.695-33.333 25.695h-133.33c-18.41 0-33.333-11.504-33.333-25.695 0-14.19 14.924-25.694 33.333-25.694z" fill="#d8e5e5" fill-rule="evenodd" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
-  <text x="100" y="143.22501" fill="#000000" font-family="sans-serif" font-size="19.756px" font-style="italic" text-anchor="middle"><tspan x="100" y="143.22501">Opcode of current</tspan><tspan x="100" y="167.91901">instruction</tspan></text>
- </g>
- <line x1="170.17" x2="241.38" y1="172.15" y2="199.01" fill="none" stroke="#000" stroke-dasharray="10" stroke-width="2"/>
 </svg>
