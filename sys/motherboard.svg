@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="15cm" height="20cm" viewBox="339 139 282 382" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs/>
   <g id="Background"/>
@@ -16,10 +16,9 @@
     </g>
     <g>
       <rect style="fill: #ffffff; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #7f7f7f" x="360" y="268" width="140" height="62" rx="8" ry="8"/>
-      <text font-size="11.2889" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="430" y="289.933">
-        <tspan x="430" y="289.933">Northbridge</tspan>
-        <tspan x="430" y="304.044"></tspan>
-        <tspan x="430" y="318.156"></tspan>
+      <text font-size="11.2889" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="430" y="296.989">
+        <tspan x="430" y="296.989">Northbridge</tspan>
+        <tspan x="430" y="311.1"></tspan>
       </text>
     </g>
     <g>
@@ -64,10 +63,9 @@
     </g>
     <g>
       <rect style="fill: #ffffff; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #7f7f7f" x="360" y="420" width="140" height="60" rx="8" ry="8"/>
-      <text font-size="11.2889" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="430" y="440.933">
-        <tspan x="430" y="440.933">Southbridge</tspan>
-        <tspan x="430" y="455.044"></tspan>
-        <tspan x="430" y="469.156"></tspan>
+      <text font-size="11.2889" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="430" y="447.989">
+        <tspan x="430" y="447.989">Southbridge</tspan>
+        <tspan x="430" y="462.1"></tspan>
       </text>
     </g>
     <g>
@@ -109,13 +107,11 @@
       <polygon style="fill: #000000; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" fill-rule="evenodd" points="503.111,474.37 511.966,473.106 508.803,476.268 509.436,480.695 "/>
       <polygon style="fill: #000000; fill-opacity: 1; stroke-opacity: 1; stroke-width: 2; stroke: #000000" fill-rule="evenodd" points="537.449,485.816 528.595,487.081 531.757,483.919 531.124,479.492 "/>
     </g>
-    <text font-size="11.2889" style="fill: #006600; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:italic;font-weight:normal" x="430" y="307.319">
-      <tspan x="430" y="307.319">Memory controller hub</tspan>
-      <tspan x="430" y="321.431">~ 50 GB/s</tspan>
+    <text font-size="11.2889" style="fill: #006600; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:italic;font-weight:normal" x="430" y="314.375">
+      <tspan x="430" y="314.375">Memory controller hub</tspan>
     </text>
-    <text font-size="11.2889" style="fill: #006600; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:italic;font-weight:normal" x="430" y="457.319">
-      <tspan x="430" y="457.319">I/O controller hub</tspan>
-      <tspan x="430" y="471.431">~ 500 MB/s</tspan>
+    <text font-size="11.2889" style="fill: #006600; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:italic;font-weight:normal" x="430" y="464.375">
+      <tspan x="430" y="464.375">I/O controller hub</tspan>
     </text>
     <text font-size="10.16" style="fill: #000000; fill-opacity: 1; stroke: none;text-anchor:middle;font-family:sans-serif;font-style:italic;font-weight:normal" x="450" y="203.95">
       <tspan x="450" y="203.95">…</tspan>
