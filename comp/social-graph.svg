@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250">
+<rect width="580" height="250" fill="white"/>
+<line x1="60" y1="125" x2="140" y2="45" stroke="#000" stroke-width="2.3"/>
+<line x1="60" y1="125" x2="140" y2="205" stroke="#000" stroke-width="2.3"/>
+<line x1="60" y1="125" x2="220" y2="125" stroke="#000" stroke-width="2.3"/>
+<line x1="140" y1="45" x2="140" y2="205" stroke="#000" stroke-width="2.3"/>
+<line x1="140" y1="45" x2="220" y2="125" stroke="#000" stroke-width="2.3"/>
+<line x1="140" y1="205" x2="220" y2="125" stroke="#000" stroke-width="2.3"/>
+<line x1="220" y1="125" x2="360" y2="125" stroke="#000" stroke-width="2.5" stroke-dasharray="7,4"/>
+<text x="290" y="114" font-family="DejaVu Sans, sans-serif" font-size="13" font-style="italic" fill="#666" text-anchor="middle">bridge</text>
+<line x1="360" y1="125" x2="440" y2="45" stroke="#000" stroke-width="2.3"/>
+<line x1="360" y1="125" x2="440" y2="205" stroke="#000" stroke-width="2.3"/>
+<line x1="360" y1="125" x2="520" y2="125" stroke="#000" stroke-width="2.3"/>
+<line x1="440" y1="45" x2="440" y2="205" stroke="#000" stroke-width="2.3"/>
+<line x1="440" y1="45" x2="520" y2="125" stroke="#000" stroke-width="2.3"/>
+<line x1="440" y1="205" x2="520" y2="125" stroke="#000" stroke-width="2.3"/>
+<circle cx="60" cy="125" r="26" fill="#FFFF00" stroke="#000" stroke-width="2.6"/>
+<text x="60" y="130" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Ann</text>
+<circle cx="140" cy="45" r="26" fill="#FFFF00" stroke="#000" stroke-width="2.6"/>
+<text x="140" y="50" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Bob</text>
+<circle cx="140" cy="205" r="26" fill="#FFFF00" stroke="#000" stroke-width="2.6"/>
+<text x="140" y="210" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Cam</text>
+<circle cx="220" cy="125" r="26" fill="#FFFF00" stroke="#000" stroke-width="2.6"/>
+<text x="220" y="130" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Dan</text>
+<circle cx="360" cy="125" r="26" fill="#8CE8FF" stroke="#000" stroke-width="2.6"/>
+<text x="360" y="130" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Eve</text>
+<circle cx="440" cy="45" r="26" fill="#8CE8FF" stroke="#000" stroke-width="2.6"/>
+<text x="440" y="50" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Fay</text>
+<circle cx="440" cy="205" r="26" fill="#8CE8FF" stroke="#000" stroke-width="2.6"/>
+<text x="440" y="210" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Gus</text>
+<circle cx="520" cy="125" r="26" fill="#8CE8FF" stroke="#000" stroke-width="2.6"/>
+<text x="520" y="130" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#000" text-anchor="middle">Joe</text>
+</svg>
